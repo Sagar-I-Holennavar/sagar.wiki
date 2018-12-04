@@ -33,3 +33,7 @@ https://user-images.githubusercontent.com/42510280/49456747-a1599280-f80f-11e8-8
 Component Hierarchy
 
 https://user-images.githubusercontent.com/42510280/49456751-a1f22900-f80f-11e8-9d71-bb51c2e8b7a3.PNG
+
+Geometric Layout
+
+https://user-images.githubusercontent.com/42510280/49457267-8cc9ca00-f810-11e8-9ee7-be3fc46d6c25.PNG
