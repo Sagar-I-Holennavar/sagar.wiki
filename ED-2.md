@@ -28,3 +28,26 @@ Information obtained through basic research and customer interaction
 |4.taking dimension limits into consideration |	The machine should not be large |
 |5.chances of damage exist since the machine needs to be portable |	The machine must be rugged and have a good battery backup and must be maintenance free |
 
+1.1:List of objectives
+
+1.The machine has to be portable 
+
+2.The machine should have  a good battery backup
+
+3.The machine should be safe to use and maintenance free
+
+4.The machine should show  a quick response 
+
+5.The machine has to be rugged 
+
+
+1.2:Pair-wise comparison chart (PCC) 
+
+|Goals |	Portable |	Rugged	|Batterybackup	|Score|
+|--|--|--|--|--|
+|Portable |	***|	1	|0	|1|
+|Rugged|	0|	***|	0|	0|
+|Batterybackup |	1|	1|	***|	2|
+
+
+
