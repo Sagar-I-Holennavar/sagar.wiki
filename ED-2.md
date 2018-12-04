@@ -49,5 +49,45 @@ Information obtained through basic research and customer interaction
 |Rugged|	0|	***|	0|	0|
 |Batterybackup |	1|	1|	***|	2|
 
+Priority of the objectives 
+
+1.Batterybackup
+
+2.Portable 
+
+3.Rugged 
+
+Problem Statement 1.1:
+
+“Design a sand art machine with a good battery backup so that it can be carried (portable ) everywhere without any charging worries.The machine should be rugged so that it prevents damage while while porting” 
+
+1.3:List of constraints
+
+1.The cost of the machine should not exceed 3000rs 
+
+2.The machine should be able to draw within a dimension limit of 1.2m*1.2m
+
+3.The machine must be able to draw at least 2 shapes
+  
+4.The machine should not exceed 2kg 
+
+Problem Statement 1.3:
+
+“Design a sand art machine with a good battery backup so that it can be carried (portable) everywhere without any charging worries .The machine should be rugged so that it prevents damage while porting .Cost and weight of the machine should not exceed Rs3000 and 2kg respectively. The dimension limit for the machine to draw is 1.2m*1.2m and it should be able to draw at least 2 shapes”
+
+1.4: List of functions:
+
+1.The machine must be able to draw different given textures 
+
+2.The machine should be able to move .
+
+3.The machine should interact with the user manually 
+
+
+Problem Statement 1.4:
+
+“Design a portable sand art machine which interacts with the user manually and has a good battery backup, lessmaintenance issues and rugged nature .And must be able to draw at least 2 different shapes on sand. The cost and weight of the machine should not exceed Rs3000 and 2kg respectively .The machine should draw patterns within a dimension limit of 1.2m*1.2m”
+
+
 
 
