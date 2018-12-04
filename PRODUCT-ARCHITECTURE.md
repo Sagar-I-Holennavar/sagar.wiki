@@ -21,5 +21,15 @@ PUGH CHART
 |   -Score|	|-6	|0	|-6	|-25|
    |   Total||	+18|	0|	+32	|-7|
 
+
 Step 1.Creation Of Functional Structure:
 
+https://user-images.githubusercontent.com/42510280/49456739-9c94de80-f80f-11e8-928c-c78b7c6eb43c.PNG
+
+Step 2.Clustering of associated functions and sub functions into module chunks
+
+https://user-images.githubusercontent.com/42510280/49456747-a1599280-f80f-11e8-8d7c-0730992e8a1e.PNG
+
+Component Hierarchy
+
+https://user-images.githubusercontent.com/42510280/49456751-a1f22900-f80f-11e8-9d71-bb51c2e8b7a3.PNG
