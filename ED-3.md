@@ -42,5 +42,13 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 |4.Pattern 	|Circles 	|Curves 	|Lines 	|Tiles and brick patterns |
 |5.Selection option|	Button	|Touch Screen|	Gesture	Voice|
 
+Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below. 
 
+https://user-images.githubusercontent.com/42510280/49458156-45443d80-f812-11e8-8d2d-61e3c9bf0e07.PNG
+
+https://user-images.githubusercontent.com/42510280/49458160-483f2e00-f812-11e8-8633-81b9b284a19c.PNG
+
+https://user-images.githubusercontent.com/42510280/49458162-49705b00-f812-11e8-9e0d-fa3780b65c90.PNG
+
+https://user-images.githubusercontent.com/42510280/49459292-bab10d80-f814-11e8-9f51-932fe67d1f87.PNG
 
