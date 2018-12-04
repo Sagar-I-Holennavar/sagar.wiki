@@ -1,0 +1,29 @@
+Case study:
+1. Need statement:‘Sand art machine’
+2. Designers: Rachana.G, Anna.J, Sagar.H, Vilas.Desai, Sushmita.H
+3. Clients: 	
+4. Users: Anybody
+
+|Questions such as |Answers |Type|
+
+|1.What is the budget?|The cost should not exceed 3000rs|Constraint |
+
+|2.What kind of drawing is expected from the machine?|Machine must be able to draw different kind of shapes|Function|
+
+|3.How should the machine interact with the user?|The machine should interact Via remote controls|Function|
+
+|4.What are the dimension limits?|The machine must be able to draw within a dimension limit of 1.2m*1.2m|Constraints| 
+
+|5.How many shapes the machine must be able to draw?|The machine must be able to draw at least 2 shapes	|Constraints |
+
+|6.Sand drawing should be done at a particular place or at different places?|The machine has to be portable as drawings has to be done in different places |Objective |
+
+|7.What’s the maximum weight the machine can be?|The machine should not exceed 2kg|Constraints|
+
+|8.What are the expectations from the machine?|It should be maintenance free and safe to use |Objective |
+
+|9.What should be the response time?|The machine must show  a quick response|Objective|
+
+|10.How long is the machine expected to work?|Machine is expected to work for a long time hence it needs to have a good battery backup|Objective|
+
+|11.What should be the machine made of?|The machine should be made up of a strong metal ,as it needs to be rugged.|Objective |
