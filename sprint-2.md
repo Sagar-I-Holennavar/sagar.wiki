@@ -23,3 +23,4 @@ sprint 2
 
 3. Flow chart
 
+![eee](https://user-images.githubusercontent.com/42510280/49561115-8421e280-f93b-11e8-87ff-533286e7a5ab.PNG)
